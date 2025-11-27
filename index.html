@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h3>Quản lí người dùng</h3>
+        <form id="todoForm">
+
+            <input type="text" id="todoInput" placeholder="Nhập tên người dùng..." required /><br><br>
+            <input type="email" id="todoEmail" placeholder="Nhập email người dùng..." required /><br><br>
+            <button type="submit">Thêm người dùng</button><br><br>
+
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Tên người dùng</th>
+                    <th>Email người dùng</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody id="todoList">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
