@@ -1,7 +1,7 @@
-const form = document.getElementById("todoForm");
-const input = document.getElementById("todoInput");
-const email = document.getElementById("todoEmail");
-const list = document.getElementById("todoList");
+const form = document.getElementById("userForm");
+const input = document.getElementById("userInput");
+const email = document.getElementById("userEmail");
+const list = document.getElementById("userList");
 
 form.addEventListener("submit", (event) => {
     event.preventDefault(); 
